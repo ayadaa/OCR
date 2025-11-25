@@ -1,0 +1,6 @@
+google-cloud-vision
+opencv-python
+numpy
+# Note: google-cloud-vision قد يقوم بتثبيت google-api-core و google-auth تلقائيًا.
+# ولكن هذه هي الحزم الأساسية التي تحتاجها للتشغيل الفعلي.
+# pip install -r requirements.txt 
